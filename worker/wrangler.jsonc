@@ -1,0 +1,40 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "codesync-live-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-28",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.05
+    }
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "MONGO_GATEWAY",
+        "class_name": "MongoGateway"
+      },
+      {
+        "name": "COLLAB_ROOM",
+        "class_name": "CollabRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["MongoGateway", "CollabRoom"]
+    }
+  ],
+  "vars": {
+    "JWT_EXPIRES_IN": "24h",
+    "CLIENT_URL": "https://codesync-live-iota.vercel.app,https://codesync-live-devesh-purohits-projects-5e4360bb.vercel.app,http://localhost:5173"
+  }
+}

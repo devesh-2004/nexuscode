@@ -1,0 +1,3 @@
+MONGODB_URI=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/codesync-live?retryWrites=true&w=majority
+JWT_SECRET=replace-with-64-char-random-secret
+CLIENT_URL=http://localhost:5173
