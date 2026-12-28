@@ -1,6 +1,4 @@
 node_modules/
-.env
-.env.local
 .env.*.local
 .dev.vars
 .dev.vars.*
@@ -10,3 +8,4 @@ dist/
 .vercel
 *.log
 .DS_Store
+config.bat

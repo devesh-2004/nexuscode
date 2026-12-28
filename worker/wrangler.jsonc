@@ -35,6 +35,6 @@
   ],
   "vars": {
     "JWT_EXPIRES_IN": "24h",
-    "CLIENT_URL": "https://codesync-live-iota.vercel.app,https://codesync-live-devesh-purohits-projects-5e4360bb.vercel.app,http://localhost:5173"
+    "CLIENT_URL": "https://nexuscode-jade.vercel.app,https://nexuscode-devesh-purohits-projects-5e4360bb.vercel.app,https://nexuscode-git-main-devesh-purohits-projects-5e4360bb.vercel.app,https://codesync-live-iota.vercel.app,http://localhost:5173"
   }
 }
